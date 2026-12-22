@@ -1,0 +1,8 @@
+work/
+output/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
